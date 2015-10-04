@@ -20,3 +20,7 @@ There are many commercial robots that are relatively low cost, oriented around f
 * Parallax Scribbler ($130, assembled, includes line following, light sensing)
 
 And many more, of course.
+
+# Sample Curricula
+* [Version 2](https://github.com/merose/VMSRobot2) of Mark's robot for Valley Montessori Middle School
+* [Version 3](https://github.com/merose/VMSRobot3) of Mark's robot for Valley Montessori Middle School
