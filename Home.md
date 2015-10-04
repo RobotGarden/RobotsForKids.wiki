@@ -22,5 +22,6 @@ There are many commercial robots that are relatively low cost, oriented around f
 And many more, of course.
 
 # Sample Curricula
+* Boebot curricula [at Parallax](http://learn.parallax.com/ShieldRobot) and [at ed4tech.com](http://www.ed4tech.com/exploringrobotics.com/index.php?option=com_content&view=article&id=92&Itemid=266)
 * [Version 2](https://github.com/merose/VMSRobot2) of Mark's robot for Valley Montessori Middle School
 * [Version 3](https://github.com/merose/VMSRobot3) of Mark's robot for Valley Montessori Middle School
