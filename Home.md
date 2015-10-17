@@ -1,11 +1,3 @@
-# Mission and Vision
-Make robotics and mechatronics available to the widest possible audience.
-
-# Principles
-* Create re-usable material for widespread use.
-* Use open source to remove barriers to access.
-* Provide a friendly and positive atmosphere for learning.
-
 # Low-Cost Commercial Robots and Kits
 There are many commercial robots that are relatively low cost, oriented around first-time hobbyists. A selected list:
 * DFRobot MiniQ v2 ($79, assembled, includes line following, IR proximity detection, IR remote, light sensing, compass)
